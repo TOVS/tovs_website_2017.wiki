@@ -1,4 +1,6 @@
 # Hoe?
 1. Zorg ervoor dat je [yarn](http://yarnpkg.com) hebt geïnstalleerd. 
-2. Clone deze repository, open je terminal en run `yarn run dev` om hem lokaal te draaien.
-3. Je kunt dan via http://localhost:8888/ de site bezoeken.
+2. Clone deze repository
+3. Download de [public_assets](https://drive.google.com/open?id=0B05acfnMGqVpbzBRUndFNlJ5bnc) van google drive, en zet ze in de map `public`
+4. Open je terminal en run `yarn run dev` om hem lokaal te draaien.
+5. Je kunt dan via http://localhost:8888/ de site bezoeken.
